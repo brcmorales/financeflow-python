@@ -1,12 +1,30 @@
 # FinanceFlow
 
-**Python 3.12 · SQLite · Streamlit · Plotly** &nbsp; [English](#english) · [Testes / Tests](https://github.com/brcmorales/financeflow-python/actions)
+**Projeto de software | Python 3.12 · SQLite · Streamlit · Plotly**
+
+[![Tests](https://github.com/brcmorales/financeflow-python/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/brcmorales/financeflow-python/actions/workflows/tests.yml)
+
+[English](#english) · [Testes / Tests](https://github.com/brcmorales/financeflow-python/actions)
 
 Painel de finanças pessoais em reais. Consulte o saldo do mês, identifique quais categorias concentram as despesas e exporte os lançamentos para uma planilha.
 
 | Demonstração | Receitas | Despesas | Saldo mensal |
 | --- | ---: | ---: | ---: |
 | 4 lançamentos fictícios | R$ 5.000,00 | R$ 1.750,00 | R$ 3.250,00 |
+
+## Visão rápida
+
+- Painel mensal de receitas, despesas e saldo, com gráficos por categoria.
+- Armazenamento local em SQLite e exportação CSV compatível com planilhas brasileiras.
+- Modo demonstração com dados fictícios, sem acesso a registros privados.
+- Testes de validação, precisão monetária, datas, CSV e integração do painel.
+
+## Arquitetura
+
+```text
+Streamlit (app.py) → ledger.py → SQLite local
+         └── gráficos Plotly / exportação CSV
+```
 
 ## Executar no Windows
 
